@@ -1,7 +1,8 @@
 @extends('layouts.app')
 
 @section('title', 'Contact Us – SkyNet Labour Services')
-@section('meta_description', 'Get in touch with SkyNet Labour Services. We are located in Ntinda, Kampala, Uganda. Call, email, or visit us today.')
+@section('meta_description', 'Get in touch with SkyNet Labour Services. We are located in Plot 1336 Portbell Road, Kitintale,
+Kampala, Uganda. Call, email, or visit us today.')
 
 @push('styles')
 <style>
@@ -33,7 +34,7 @@
     .contact-info-card h4 {
         font-size: 14px;
         font-weight: 700;
-        color: var(--red);
+        color: #111;
         margin-bottom: 18px;
         padding-bottom: 10px;
         border-bottom: 1px solid var(--border);
@@ -50,18 +51,18 @@
         width: 38px;
         height: 38px;
         border-radius: 8px;
-        background: rgba(229,57,53,0.1);
-        border: 1px solid rgba(229,57,53,0.2);
+        background: #f0f0f0;
+        border: 1px solid #ddd;
         display: flex;
         align-items: center;
         justify-content: center;
-        color: var(--red);
+        color: #333;
         font-size: 14px;
         flex-shrink: 0;
     }
     .contact-info-text label { font-size: 11px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 3px; }
     .contact-info-text span, .contact-info-text a { font-size: 14px; color: var(--text); font-weight: 600; }
-    .contact-info-text a:hover { color: var(--red); }
+    .contact-info-text a:hover { color: #000; text-decoration: underline; }
 
     /* Hours table */
     .hours-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.04); font-size: 13px; }
@@ -102,7 +103,7 @@
         text-align: center;
         padding: 20px;
     }
-    .map-placeholder i { font-size: 36px; color: var(--red); margin-bottom: 10px; }
+    .map-placeholder i { font-size: 36px; color: #555; margin-bottom: 10px; }
     .map-placeholder p { font-size: 13px; color: var(--text-muted); }
 
     .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -205,7 +206,7 @@
                         <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
                         <div class="contact-info-text">
                             <label>Office Address</label>
-                            <span>Plot 2577 Sempagala Zone,<br>Ntinda, Kampala, Uganda</span>
+                            <span>Plot 1336 Portbell Road, Kitintale<br>P.O.Box 189743, Kampala, Uganda</span>
                         </div>
                     </div>
                     <div class="contact-info-item">
@@ -219,7 +220,7 @@
                         <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
                         <div class="contact-info-text">
                             <label>Email Address</label>
-                            <a href="mailto:info@skynetlabour.co.ug">info@skynetlabour.co.ug</a>
+                            <a href="mailto:info@skynetlabour.com">info@skynetlabour.com</a>
                         </div>
                     </div>
                     <div class="contact-info-item">
@@ -255,8 +256,8 @@
                 <!-- Map -->
                 <div class="map-placeholder">
                     <i class="fas fa-map-marked-alt"></i>
-                    <p><strong style="color: var(--text);">Plot 2577 Sempagala Zone, Ntinda</strong><br>Kampala, Uganda</p>
-                    <a href="https://maps.google.com/?q=Ntinda+Kampala+Uganda" target="_blank" class="btn btn-primary btn-sm" style="margin-top: 14px;">
+                    <p><strong style="color: var(--text);">Plot 1336 Portbell Road, Kitintale</strong><br>Kampala, Uganda</p>
+                    <a href="https://maps.google.com/?q=Plot+1336+Portbell+Road+Kitintale+Kampala+Uganda" target="_blank" class="btn btn-primary btn-sm" style="margin-top: 14px;">
                         <i class="fas fa-directions"></i> Get Directions
                     </a>
                 </div>

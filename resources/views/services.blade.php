@@ -7,7 +7,7 @@
 <style>
     /* ===== SERVICES LIST (matching labourer.agency layout) ===== */
     .services-list-section {
-        background: var(--dark2);
+        background: #ffffff;
         padding: 60px 0;
         border-bottom: 3px solid var(--border);
     }
@@ -39,15 +39,15 @@
         transition: all 0.2s;
         font-weight: 500;
     }
-    .services-columns a:hover { color: var(--red); padding-left: 8px; }
+    .services-columns a:hover { color: #000; padding-left: 8px; font-weight: 600; }
 
     /* ===== SERVICE DETAIL SECTIONS ===== */
     .service-detail {
         padding: 80px 0;
         border-bottom: 1px solid var(--border);
     }
-    .service-detail:nth-child(even) { background: var(--dark2); }
-    .service-detail:nth-child(odd) { background: var(--dark); }
+    .service-detail:nth-child(even) { background: #f7f8fa; }
+    .service-detail:nth-child(odd) { background: #ffffff; }
     .service-detail-inner {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -61,7 +61,7 @@
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 2px;
-        color: var(--red);
+        color: #555;
         margin-bottom: 12px;
     }
     .service-detail h3 {
@@ -73,7 +73,7 @@
     }
     .service-detail p {
         font-size: 17px;
-        color: var(--text-muted);
+        color: #333;
         line-height: 1.9;
         margin-bottom: 16px;
     }
@@ -81,7 +81,7 @@
         border-radius: 14px;
         overflow: hidden;
         border: 2px solid var(--border);
-        box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+        box-shadow: 0 20px 60px rgba(0,0,0,0.10);
         position: relative;
     }
     .service-detail-img img {
@@ -110,7 +110,7 @@
     .service-checklist li {
         padding: 8px 0;
         font-size: 16px;
-        color: var(--text-muted);
+        color: #333;
         display: flex;
         align-items: center;
         gap: 10px;
@@ -140,21 +140,6 @@
 @endpush
 
 @section('content')
-
-<!-- Page Hero -->
-<div class="page-hero">
-    <div class="container">
-        <div class="breadcrumb" style="margin-bottom: 10px;">
-            <a href="{{ route('home') }}">Home</a>
-            <i class="fas fa-chevron-right"></i>
-            <span>Services</span>
-        </div>
-        <h1 class="page-hero-title">Our Services</h1>
-        <p style="color: var(--text-muted); font-size: 15px; margin-top: 6px; max-width: 560px;">
-            Comprehensive labour hire solutions for businesses of every size across Uganda and East Africa.
-        </p>
-    </div>
-</div>
 
 <!-- ===== SERVICES LIST (exact labourer.agency style) ===== -->
 <section class="services-list-section">
@@ -241,6 +226,32 @@
             </div>
             <div class="service-detail-img animate-on-scroll">
                 <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=700&q=80" alt="Labour Staffing Uganda">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SERVICE DETAIL: LABOUR SUPPLY ===== -->
+<section class="service-detail" id="supply">
+    <div class="container">
+        <div class="service-detail-inner">
+            <div class="animate-on-scroll">
+                <span class="service-tag">Labour Supply</span>
+                <h2>LABOUR SUPPLY SERVICES</h2>
+                <h3>Reliable Workforce Supply Across Uganda &amp; East Africa</h3>
+                <p>SkyNet Labour Services maintains a large, pre-vetted pool of skilled and unskilled workers ready for immediate supply. Whether you need 5 workers or 500, we can mobilise quickly to meet your requirements — anywhere in Uganda and the wider East African region.</p>
+                <p>Our labour supply model is ideal for contractors, manufacturers, and large-scale businesses that require consistent, reliable manpower supply over extended periods. We handle all compliance, payroll administration, and worker welfare on your behalf.</p>
+                <ul class="service-checklist">
+                    <li>Large pre-vetted workforce database</li>
+                    <li>Rapid mobilisation — 24 hours or less</li>
+                    <li>Scalable — 5 to 500+ workers</li>
+                    <li>Compliance and payroll managed by us</li>
+                    <li>Available across Uganda and East Africa</li>
+                </ul>
+                <a href="{{ route('book-staff') }}" class="btn btn-primary">Request Labour Supply</a>
+            </div>
+            <div class="service-detail-img animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=700&q=80" alt="Labour Supply Uganda">
             </div>
         </div>
     </div>

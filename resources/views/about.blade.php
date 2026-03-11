@@ -7,7 +7,7 @@
 <style>
     /* About Hero Banner */
     .about-banner {
-        background: linear-gradient(135deg, #1a0a0a 0%, #0d0d0d 50%, #0a1a0a 100%);
+        background: #f7f8fa;
         border: 1px solid var(--border);
         border-radius: 16px;
         padding: 50px 40px;
@@ -25,7 +25,7 @@
         top: -60px; right: -60px;
         width: 200px; height: 200px;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(229,57,53,0.12), transparent);
+        background: transparent;
     }
     .about-banner::after {
         content: '';
@@ -33,10 +33,10 @@
         bottom: -40px; left: -40px;
         width: 150px; height: 150px;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(67,160,71,0.1), transparent);
+        background: transparent;
     }
-    .about-banner h2 { font-size: 32px; font-weight: 900; line-height: 1.2; margin-bottom: 16px; }
-    .about-banner p { font-size: 15px; color: var(--text-muted); line-height: 1.8; margin-bottom: 20px; }
+    .about-banner h2 { font-size: 38px; font-weight: 900; line-height: 1.2; margin-bottom: 16px; color: #111; }
+    .about-banner p { font-size: 17px; color: #333; line-height: 1.9; margin-bottom: 20px; }
     .about-banner-img {
         border-radius: 12px;
         overflow: hidden;
@@ -47,9 +47,10 @@
     /* Section styles */
     .about-section { margin-bottom: 50px; }
     .about-section-title {
-        font-size: 22px;
+        font-size: 28px;
         font-weight: 800;
         margin-bottom: 6px;
+        color: #111;
     }
     .about-section-sub {
         font-size: 14px;
@@ -89,13 +90,13 @@
     .mvv-card.mission .mvv-icon { background: rgba(229,57,53,0.1); color: var(--red); }
     .mvv-card.vision .mvv-icon { background: rgba(67,160,71,0.1); color: var(--green-bright); }
     .mvv-card.values .mvv-icon { background: rgba(255,193,7,0.1); color: #FFC107; }
-    .mvv-card h3 { font-size: 16px; font-weight: 800; margin-bottom: 12px; }
-    .mvv-card p { font-size: 13px; color: var(--text-muted); line-height: 1.7; }
+    .mvv-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 12px; color: #111; }
+    .mvv-card p { font-size: 15px; color: #444; line-height: 1.8; }
 
     /* Story split */
     .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
-    .story-content h3 { font-size: 20px; font-weight: 800; margin-bottom: 14px; }
-    .story-content p { font-size: 14px; color: var(--text-muted); line-height: 1.8; margin-bottom: 14px; }
+    .story-content h3 { font-size: 26px; font-weight: 800; margin-bottom: 16px; color: #111; }
+    .story-content p { font-size: 16px; color: #333; line-height: 1.9; margin-bottom: 16px; }
     .story-img { border-radius: 14px; overflow: hidden; height: 360px; }
     .story-img img { width: 100%; height: 100%; object-fit: cover; }
 
@@ -108,7 +109,7 @@
         padding: 24px 20px;
         text-align: center;
     }
-    .about-stat-card .num { font-size: 36px; font-weight: 900; color: var(--red); }
+    .about-stat-card .num { font-size: 36px; font-weight: 900; color: #111; }
     .about-stat-card .label { font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 4px; }
 
     /* Team */
@@ -124,7 +125,7 @@
     .team-card-img i { font-size: 64px; color: rgba(229,57,53,0.3); }
     .team-card-body { padding: 20px; }
     .team-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
-    .team-card .role { font-size: 12px; color: var(--red); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px; }
+    .team-card .role { font-size: 12px; color: #444; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px; }
     .team-card p { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
 
     /* Values list */
@@ -141,14 +142,14 @@
     .value-icon {
         width: 36px; height: 36px;
         border-radius: 8px;
-        background: rgba(229,57,53,0.1);
-        color: var(--red);
+        background: #f0f0f0;
+        color: #222;
         display: flex; align-items: center; justify-content: center;
         font-size: 14px;
         flex-shrink: 0;
     }
-    .value-text h5 { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
-    .value-text p { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    .value-text h5 { font-size: 16px; font-weight: 700; margin-bottom: 6px; color: #111; }
+    .value-text p { font-size: 15px; color: #444; line-height: 1.6; }
 
     @media (max-width: 900px) {
         .about-banner { grid-template-columns: 1fr; }
@@ -188,11 +189,12 @@
         <!-- About Banner -->
         <div class="about-banner">
             <div style="position: relative; z-index: 1;">
-                <div style="display: inline-flex; align-items: center; gap: 8px; background: rgba(229,57,53,0.12); border: 1px solid rgba(229,57,53,0.25); border-radius: 50px; padding: 6px 14px; font-size: 12px; font-weight: 700; color: var(--red); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 16px;">
+                <div style="display: inline-flex; align-items: center; gap: 8px; background: #f0f0f0; border: 1px solid #ddd; border-radius: 50px; padding: 6px 14px; font-size: 12px; font-weight: 700; color: #333; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 16px;">
                     <i class="fas fa-star"></i> Established in Kampala
                 </div>
-                <h2>Connecting Workers with<br><span style="color: var(--red);">Opportunities</span> Since Day One</h2>
-                <p>SkyNet Labour Services is a professional labour hire company based in Ntinda, Kampala, Uganda. We specialise in recruiting, vetting, and deploying skilled and unskilled workers to businesses, homes, and organisations across Uganda and the East African region.</p>
+                <h2>Connecting Workers with<br><span>Opportunities</span> Since Day One</h2>
+                <p>SkyNet Labour Services is a professional labour hire company based in Plot 1336 Portbell Road, Kitintale,
+Kampala, Uganda. We specialise in recruiting, vetting, and deploying skilled and unskilled workers to businesses, homes, and organisations across Uganda and the East African region.</p>
                 <div style="display: flex; gap: 12px; flex-wrap: wrap;">
                     <a href="{{ route('book-staff') }}" class="btn btn-primary">
                         <i class="fas fa-hard-hat"></i> Book Staff
@@ -266,7 +268,7 @@
                     <p>Our workers are thoroughly screened, background-checked, and often trained before deployment. We are fully registered and operate in compliance with Uganda's labour laws and the Employment Act.</p>
                     <div style="display: flex; gap: 20px; margin-top: 20px;">
                         <div style="text-align: center; padding: 14px 20px; background: var(--dark3); border: 1px solid var(--border); border-radius: 10px;">
-                            <div style="font-size: 22px; font-weight: 900; color: var(--red);">24hrs</div>
+                            <div style="font-size: 22px; font-weight: 900; color: #111;">24hrs</div>
                             <div style="font-size: 11px; color: var(--text-dim); text-transform: uppercase; margin-top: 2px;">Response Time</div>
                         </div>
                         <div style="text-align: center; padding: 14px 20px; background: var(--dark3); border: 1px solid var(--border); border-radius: 10px;">
@@ -274,7 +276,7 @@
                             <div style="font-size: 11px; color: var(--text-dim); text-transform: uppercase; margin-top: 2px;">Vetted Workers</div>
                         </div>
                         <div style="text-align: center; padding: 14px 20px; background: var(--dark3); border: 1px solid var(--border); border-radius: 10px;">
-                            <div style="font-size: 22px; font-weight: 900; color: var(--red);">12+</div>
+                            <div style="font-size: 22px; font-weight: 900; color: #111;">12+</div>
                             <div style="font-size: 11px; color: var(--text-dim); text-transform: uppercase; margin-top: 2px;">Sectors</div>
                         </div>
                     </div>
@@ -334,42 +336,9 @@
             </div>
         </div>
 
-        <!-- Team Section -->
-        <div class="about-section">
-            <div class="section-header">
-                <div class="section-tag">Our People</div>
-                <h2 class="section-title">Meet the SkyNet Team</h2>
-            </div>
-            <div class="team-grid">
-                <div class="team-card">
-                    <div class="team-card-img"><i class="fas fa-user-tie"></i></div>
-                    <div class="team-card-body">
-                        <h4>Managing Director</h4>
-                        <div class="role">Leadership &amp; Strategy</div>
-                        <p>Leads SkyNet's operations, partnerships, and growth strategy across Uganda and the East African market.</p>
-                    </div>
-                </div>
-                <div class="team-card">
-                    <div class="team-card-img"><i class="fas fa-users-cog"></i></div>
-                    <div class="team-card-body">
-                        <h4>HR &amp; Recruitment Manager</h4>
-                        <div class="role">Talent Acquisition</div>
-                        <p>Oversees worker screening, background checks, onboarding, and compliance with Uganda labour laws.</p>
-                    </div>
-                </div>
-                <div class="team-card">
-                    <div class="team-card-img"><i class="fas fa-briefcase"></i></div>
-                    <div class="team-card-body">
-                        <h4>Client Relations Manager</h4>
-                        <div class="role">Business Development</div>
-                        <p>Manages employer accounts, coordinates bookings, and ensures client satisfaction throughout every engagement.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
 
         <!-- CTA -->
-        <div style="background: linear-gradient(135deg, #1a0808, var(--dark3)); border: 1px solid rgba(229,57,53,0.2); border-radius: 16px; padding: 48px 40px; text-align: center;">
+        <div style="background: #f7f8fa; border: 1px solid #e0e0e0; border-radius: 16px; padding: 48px 40px; text-align: center;">
             <h2 style="font-size: 28px; font-weight: 900; margin-bottom: 12px;">Ready to Work With Us?</h2>
             <p style="font-size: 15px; color: var(--text-muted); margin-bottom: 28px; max-width: 520px; margin-left: auto; margin-right: auto;">Whether you need workers or you're looking for work — SkyNet Labour Services is here to help. Get started today.</p>
             <div style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">

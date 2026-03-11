@@ -17,16 +17,16 @@
         background: linear-gradient(135deg, var(--red-dark), var(--red));
         padding: 28px 32px;
     }
-    .booking-form-header h2 { font-size: 22px; font-weight: 800; color: #fff; margin-bottom: 6px; }
-    .booking-form-header p { font-size: 14px; color: rgba(255,255,255,0.85); }
+    .booking-form-header h2 { font-size: 26px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+    .booking-form-header p { font-size: 16px; color: rgba(255,255,255,0.9); }
     .booking-form-body { padding: 32px; }
 
     .form-section-title {
-        font-size: 13px;
+        font-size: 16px;
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 1px;
-        color: var(--red);
+        color: #222;
         margin: 24px 0 14px;
         padding-bottom: 8px;
         border-bottom: 1px solid var(--border);
@@ -48,9 +48,9 @@
         margin-bottom: 20px;
     }
     .info-sidebar-card h4 {
-        font-size: 14px;
+        font-size: 17px;
         font-weight: 700;
-        color: var(--red);
+        color: #111;
         margin-bottom: 16px;
         padding-bottom: 10px;
         border-bottom: 1px solid var(--border);
@@ -75,13 +75,13 @@
         justify-content: center;
         flex-shrink: 0;
     }
-    .process-text h5 { font-size: 13px; font-weight: 700; margin-bottom: 3px; }
-    .process-text p { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+    .process-text h5 { font-size: 16px; font-weight: 700; margin-bottom: 4px; color: #111; }
+    .process-text p { font-size: 15px; color: #444; line-height: 1.6; }
 
     .service-tag-grid { display: flex; flex-wrap: wrap; gap: 8px; }
     .service-tag {
-        font-size: 11px;
-        padding: 5px 12px;
+        font-size: 14px;
+        padding: 7px 16px;
         border-radius: 50px;
         background: rgba(229,57,53,0.08);
         color: var(--text-muted);
@@ -99,8 +99,8 @@
         text-align: center;
     }
     .contact-quick i { font-size: 30px; color: var(--green-bright); margin-bottom: 10px; display: block; }
-    .contact-quick h4 { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
-    .contact-quick p { font-size: 12px; color: var(--text-muted); margin-bottom: 14px; }
+    .contact-quick h4 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .contact-quick p { font-size: 15px; color: #444; margin-bottom: 16px; }
 
     @media (max-width: 900px) {
         .booking-layout { grid-template-columns: 1fr; }
@@ -112,22 +112,7 @@
 
 @section('content')
 
-<!-- Page Hero -->
-<div class="page-hero">
-    <div class="container">
-        <div class="breadcrumb" style="margin-bottom: 10px;">
-            <a href="{{ route('home') }}">Home</a>
-            <i class="fas fa-chevron-right"></i>
-            <span>Book Staff</span>
-        </div>
-        <h1 class="page-hero-title">Book Qualified Workers</h1>
-        <p style="color: var(--text-muted); font-size: 15px; margin-top: 8px; max-width: 560px;">
-            Tell us your staffing needs and we'll match you with pre-vetted, ready-to-work personnel — fast.
-        </p>
-    </div>
-</div>
-
-<section class="section">
+<section class="section" style="padding-top: 50px;">
     <div class="container">
         <div class="booking-layout">
             <!-- Main Form -->
@@ -306,7 +291,7 @@
                 <div class="info-sidebar-card">
                     <h4><i class="fas fa-shield-alt"></i> Why Choose SkyNet?</h4>
                     @foreach(['All workers are background-checked', 'Fast deployment — within 24–48 hrs', 'Competitive & transparent pricing', 'Fully compliant with Uganda labour laws', 'Dedicated account managers', 'Replace guarantee if unsatisfied'] as $point)
-                    <div style="display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.04); font-size: 13px; color: var(--text-muted);">
+                    <div style="display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.04); font-size: 16px; color: #333;">
                         <i class="fas fa-check-circle" style="color: var(--green-bright); margin-top: 2px; flex-shrink: 0;"></i>
                         <span>{{ $point }}</span>
                     </div>

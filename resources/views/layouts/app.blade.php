@@ -32,8 +32,8 @@
             --dark5:       #e8e8e8;
             --border:      #e5e7eb;
             --text:        #1a1a1a;
-            --text-muted:  #6b7280;
-            --text-dim:    #9ca3af;
+            --text-muted:  #333333;
+            --text-dim:    #555555;
         }
 
         /* ============================================================
@@ -163,12 +163,12 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            height: 110px;
+            height: 120px;
         }
 
         /* Logo — large like workforce.ae */
         .logo { display: flex; align-items: center; flex-shrink: 0; }
-        .logo img { height: 100px; width: auto; display: block; }
+        .logo img { height: 110px; width: auto; display: block; }
 
         /* Nav Links */
         .nav-links {
@@ -191,7 +191,7 @@
             letter-spacing: 0;
         }
         .nav-links > li > a:hover,
-        .nav-links > li > a.active { color: var(--red); }
+        .nav-links > li > a.active { color: #000000; font-weight: 700; }
         .nav-links > li > a .chevron {
             font-size: 9px;
             color: #9ca3af;
@@ -675,8 +675,8 @@
             /* Extra bottom padding so fixed bar doesn't cover content */
             body { padding-bottom: 68px; }
             /* Smaller logo on mobile */
-            .logo img { height: 68px; }
-            .navbar-inner { height: 80px; }
+            .logo img { height: 90px; }
+            .navbar-inner { height: 100px; }
         }
         @media (max-width: 480px) {
             .grid-4 { grid-template-columns: 1fr 1fr; }
@@ -735,9 +735,9 @@
                     <i class="fas fa-phone-alt"></i>
                     <span>+256 709 352 900</span>
                 </a>
-                <a href="mailto:info@skynetlabour.ug">
+                <a href="mailto:info@skynetlabour.com">
                     <i class="fas fa-envelope"></i>
-                    <span>info@skynetlabour.ug</span>
+                    <span>info@skynetlabour.com</span>
                 </a>
             </div>
             <div class="topbar-right">
@@ -887,11 +887,11 @@
                         </li>
                         <li>
                             <div class="fc-icon"><i class="fas fa-envelope"></i></div>
-                            <div><a href="mailto:info@skynetlabour.ug">info@skynetlabour.ug</a></div>
+                            <div><a href="mailto:info@skynetlabour.com">info@skynetlabour.com</a></div>
                         </li>
                         <li>
                             <div class="fc-icon"><i class="fas fa-globe"></i></div>
-                            <div><a href="http://www.skynetlabour.ug" target="_blank">www.skynetlabour.ug</a></div>
+                            <div><a href="http://www.skynetlabour.com" target="_blank">www.skynetlabour.com</a></div>
                         </li>
                     </ul>
                 </div>
@@ -913,7 +913,7 @@
 
             <!-- Bottom Bar -->
             <div class="footer-bottom">
-                <p>&copy; {{ date('Y') }} SkyNet Labour Services Ltd. Plot 2577 Sempagala Zone, Ntinda, Kampala, Uganda.</p>
+                <p>&copy; {{ date('Y') }} SkyNet Labour Services Ltd. Plot 1336 Portbell Road, Kitintale, Kampala, Uganda.</p>
                 <div class="footer-bottom-links">
                     <a href="#">Privacy Policy</a>
                     <a href="#">Terms of Service</a>
@@ -927,7 +927,7 @@
         <a href="tel:+256776774834" aria-label="Call us">
             <i class="fas fa-phone-alt"></i>
         </a>
-        <a href="mailto:info@skynetlabour.ug" aria-label="Email us">
+        <a href="mailto:info@skynetlabour.com" aria-label="Email us">
             <i class="fas fa-envelope"></i>
         </a>
         <a href="https://wa.me/256776774834" target="_blank" aria-label="WhatsApp">

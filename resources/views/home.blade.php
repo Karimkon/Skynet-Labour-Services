@@ -27,7 +27,7 @@
         content: '';
         position: absolute;
         inset: 0;
-        background: linear-gradient(135deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.5) 50%, rgba(46,125,50,0.15) 100%);
+        background: linear-gradient(135deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 60%, rgba(0,0,0,0.1) 100%);
     }
     .hero-slide-1 { background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80'); }
     .hero-slide-2 { background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1600&q=80'); }
@@ -748,11 +748,31 @@
     </div>
 </section>
 
+<!-- ===== WHO WE ARE ===== -->
+<section class="section" style="background:#ffffff; padding: 80px 0;">
+    <div class="container">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+            <div>
+                <span class="badge badge-red" style="margin-bottom:16px; display:inline-block;">Who We Are</span>
+                <h2 style="font-size:38px; font-weight:900; color:#111; line-height:1.2; margin-bottom:20px;">Uganda's Trusted<br>Labour Hire Partner</h2>
+                <p style="font-size:17px; color:#333; line-height:1.9; margin-bottom:16px;">SkyNet Labour Services is a professional manpower supply company based in Kitintale, Kampala, Uganda. We connect businesses with skilled, vetted, and reliable workers across every industry in East &amp; Central Africa.</p>
+                <p style="font-size:17px; color:#333; line-height:1.9; margin-bottom:28px;">From construction sites to corporate offices, domestic homes to industrial facilities — we deliver the right people, at the right time, every time. All our workers are background-checked, reference-verified, and ready to perform from day one.</p>
+                <div style="display:flex; gap:14px; flex-wrap:wrap;">
+                    <a href="{{ route('about') }}" class="btn btn-primary"><i class="fas fa-info-circle"></i> Learn About Us</a>
+                    <a href="{{ route('book-staff') }}" class="btn btn-outline"><i class="fas fa-users"></i> Book Staff</a>
+                </div>
+            </div>
+            <div style="border-radius:16px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,0.12);">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&q=80" alt="SkyNet Labour Services Uganda" style="width:100%; height:420px; object-fit:cover; display:block;">
+            </div>
+        </div>
+    </div>
+</section>
 <!-- ===== SERVICES ===== -->
 <section class="section services-section">
     <div class="container">
         <div class="section-header center animate-on-scroll">
-            <span class="badge badge-red">What We Offer</span>
+            <span class="badge badge-red">Our Services</span>
             <h2 class="section-title">Our Labour Hire Services</h2>
             <div class="divider center"></div>
             <p class="section-subtitle">From skilled tradespeople to domestic staff — we provide comprehensive labour hire solutions tailored to your needs.</p>
@@ -1098,15 +1118,15 @@
                         <div class="home-contact-info-icon"><i class="fas fa-envelope"></i></div>
                         <div class="home-contact-info-text">
                             <label>E-Mail</label>
-                            <a href="mailto:info@skynetlabour.ug">info@skynetlabour.ug</a>
+                            <a href="mailto:info@skynetlabour.com">info@skynetlabour.com</a>
                         </div>
                     </div>
                     <div class="home-contact-info-item">
                         <div class="home-contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
                         <div class="home-contact-info-text">
                             <label>Location</label>
-                            <span>Ntinda, Kampala,</span>
-                            <span>Uganda</span>
+                            <span>Plot 1336 Portbell Road, Kitintale,</span>
+                            <span>P.O.Box 189743, Kampala, Uganda</span>
                         </div>
                     </div>
                     <div class="home-contact-info-item">
